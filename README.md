@@ -1,1 +1,1 @@
-Aca vá la explicación del código
+This code calculates the pair correlation function from a set of files containing particle positions across different realizations. The code is particularly designed to use experimental data, in which each file can be considered as an independent frame from a time sequence, although all frames are averaged 
